@@ -12,6 +12,14 @@ Projetos práticos de desenvolvimento Python, focados em manipulação de estrut
 
 ---
 
+## 🧩 Projetos concluídos (Nível 1)
+
+* [`calculadora_gorjetas.py`](iniciante_programacao/calculadora_gorjetas.py): calculadora de gorjeta.
+* [`jogo_da_adivinhacao.py`](iniciante_programacao/jogo_da_adivinhacao.py): jogo com laços e controle de fluxo.
+* [`codigo_secreto.py`](iniciante_programacao/codigo_secreto.py): exercício de entrada de dados e condições.
+
+> Os níveis 2 a 4 abaixo são os **próximos passos** do roteiro, ainda não concluídos. Já apliquei Pandas, Matplotlib e SQL em um projeto real: [retail_one_project](https://github.com/tisilvar/retail_one_project).
+
 ## 📚 Roteiro de Estudos em Python
 
 Este roteiro é baseado em materiais de referência e reflete minha jornada de aprendizado.
