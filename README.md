@@ -78,5 +78,5 @@ A maioria dos projetos neste repositório pode ser executada diretamente pela li
 
 **Exemplo:**
 ```bash
-python jogo_da_adivinhacao.py
+python iniciante_programacao/jogo_da_adivinhacao.py
 ```
